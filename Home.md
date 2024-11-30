@@ -9,5 +9,6 @@ O ZloHub Frontend é a interface visual da plataforma ZloHub, projetada para ofe
 1. [Visão Geral](./Visao-Geral)
 2. [Configuração do Ambiente](./Configuracao-do-Ambiente)
 3. [Fluxo de Navegação e Funcionalidades](./Fluxo-de-Navegacao-e-Funcionalidades)
-5. [Diagramas do Sistema](./Diagramas-do-Sistema)
-6. [Relatório de Qualidade](./Relatorio-de-Qualidade)
+4. [Diagramas do Sistema](./Diagramas-do-Sistema)
+5. [Relatório de Qualidade](./Relatorio-de-Qualidade)
+6. [Modelagem C4](./Modelagem-C4)
